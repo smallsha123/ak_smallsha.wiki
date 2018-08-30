@@ -1,0 +1,2 @@
+如何使用Yii组件呢？
+当您使用的是composer安装的此包，只需要在项目入口调用Func.php文件中的startComponent()方法即可。
